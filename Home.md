@@ -26,7 +26,7 @@ The "easy" way for the library is to add your "Build/obj" directory to the envir
 The "official" way is, to do a `$ sudo -E make install`. Libraries are stored now also into `/usr/GNUstep/Local/Library/Libraries` and frameworks into `/usr/GNUstep/Local/Frameworks`.
 
 ## Step Four: Let GNUstep find your Framework at runtime
-Maybe it's my insufficient knowledge about GNUstep and/or missing skills using a search engine. 'trace' reveals, that Framework files are only searched in a `/Library/Frameworks' directory.
+Maybe it's my insufficient knowledge about GNUstep and/or missing skills using a search engine. 'strace' reveals, that Framework files are only searched in a `/Library/Frameworks' directory.
 
 If you use the 'make install' way:
 
