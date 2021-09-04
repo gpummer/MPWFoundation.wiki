@@ -23,7 +23,7 @@ Add `include $(GNUSTEP_MAKEFILES)/framework.make` to the GNUmakefile.preamble.
 
 The "easy" way for the library is to add your "Build/obj" directory to the environment variable `LD_LIBRARY_PATH`. The framework is also stored in this directory.
 
-The "official" way is, to do a `$ sudo -E make install`. Libraries are stored now also in `/usr/GNUstep/Local/Library/Libraries` and `/usr/GNUstep/Local/Frameworks`.
+The "official" way is, to do a `$ sudo -E make install`. Libraries are stored now also into `/usr/GNUstep/Local/Library/Libraries` and frameworks into `/usr/GNUstep/Local/Frameworks`.
 
 ## Step Four: Let GNUstep find your Framework at runtime
 Maybe it's my insufficient knowledge about GNUstep and/or missing skills using a search engine. 'trace' reveals, that Framework files are only searched in a `/Library/Frameworks' directory.
